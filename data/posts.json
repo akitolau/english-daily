@@ -2993,6 +2993,208 @@
     }
    ],
    "wordtips": "今天这 10 个词里，debris、decent、depict 最值得先吃透；其余的做到「见到能认出来」，写作时自然会想起来。"
+  },
+  {
+   "date": "2026-11-29",
+   "title": "科技 · 太空探索的价值",
+   "chunks": [
+    "d20261129"
+   ],
+   "words": [
+    {
+     "w": "evolve",
+     "ipa": "i'vɔlv",
+     "pos": "v.",
+     "defs": [
+      "进化；发展",
+      "vi. 进展,进化,展开vt. 使发展,推论,使进化",
+      "v.使逐渐形成，进化"
+     ],
+     "ex": "Languages evolve over centuries as speakers borrow words and adapt to new technologies.",
+     "zh": "语言随着使用者借用词汇和适应新技术而历经数百年演变。",
+     "exams": [
+      "GRE",
+      "IELTS",
+      "TOEFL"
+     ]
+    },
+    {
+     "w": "exceed",
+     "ipa": "ik'si:d",
+     "pos": "v.",
+     "defs": [
+      "超出",
+      "v. 超过，超出",
+      "v.超过；超出"
+     ],
+     "ex": "Air pollution levels in the city regularly exceed the limits recommended by health agencies.",
+     "zh": "该市的空气污染水平经常超过卫生机构建议的限值。",
+     "exams": [
+      "GRE",
+      "IELTS",
+      "TOEFL"
+     ]
+    },
+    {
+     "w": "exotic",
+     "ipa": "ig'zɔutik",
+     "pos": "adj.",
+     "defs": [
+      "外来的；异国情调的",
+      "a. 异国的,外来的n. 外来物,舶来品",
+      "a.珍奇的；来自异国的"
+     ],
+     "ex": "The garden showcases exotic plants imported from tropical regions around the world.",
+     "zh": "这座花园展示了从世界各地热带地区进口的外来植物。",
+     "exams": [
+      "GRE",
+      "IELTS",
+      "TOEFL"
+     ]
+    },
+    {
+     "w": "fabric",
+     "ipa": "'fæbrik",
+     "pos": "n.",
+     "defs": [
+      "织物；布料",
+      "n. 布，织品; 结构",
+      "n.纺织品；结构"
+     ],
+     "ex": "The museum displays silk fabric traded along the ancient routes connecting Asia and Europe.",
+     "zh": "博物馆展出了沿连接亚欧的古代路线交易的丝绸织物。",
+     "exams": [
+      "GRE",
+      "IELTS",
+      "TOEFL"
+     ]
+    },
+    {
+     "w": "filter",
+     "ipa": "'filtə",
+     "pos": "v./n.",
+     "defs": [
+      "过滤；（光或声音）透过；过滤器",
+      "n. 过滤器; vt. 过滤",
+      "n.滤纸；v.过滤"
+     ],
+     "ex": "These plants filter harmful chemicals from the water before it reaches the lake.",
+     "zh": "这些植物在水到达湖泊之前过滤掉其中的有害化学物质。",
+     "exams": [
+      "GRE",
+      "IELTS",
+      "TOEFL"
+     ]
+    },
+    {
+     "w": "frigid",
+     "ipa": "'fridʒid",
+     "pos": "adj.",
+     "defs": [
+      "寒冷的",
+      "a. 寒冷的,严寒的,冷淡的",
+      "a.寒冷的；(人)冷淡的，不热情的"
+     ],
+     "ex": "Few animals can survive the frigid temperatures of the Antarctic interior during winter.",
+     "zh": "很少有动物能在冬季南极内陆的严寒中生存。",
+     "exams": [
+      "GRE",
+      "IELTS",
+      "TOEFL"
+     ]
+    },
+    {
+     "w": "galaxy",
+     "ipa": "'gæləksi",
+     "pos": "n.",
+     "defs": [
+      "星系",
+      "n. 银河,星系,一群显赫的人物",
+      "n.(银河)星群；显赫的人群"
+     ],
+     "ex": "Our galaxy contains billions of stars, many of which may host their own planetary systems.",
+     "zh": "我们的星系包含数十亿颗恒星，其中许多可能拥有自己的行星系统。",
+     "exams": [
+      "GRE",
+      "IELTS",
+      "TOEFL"
+     ]
+    },
+    {
+     "w": "handle",
+     "ipa": "'hændl",
+     "pos": "n./v.",
+     "defs": [
+      "柄；把手；拿；处理",
+      "n. 柄,把手,把柄,手感vt. 触摸,运用,操作,处理,买卖vi. 搬运,易于操",
+      "n.柄，把手；v.处理"
+     ],
+     "ex": "Teachers must learn to handle disruptive behaviour without losing control of the classroom.",
+     "zh": "教师必须学会处理扰乱行为而不失去对课堂的控制。",
+     "exams": [
+      "GRE",
+      "IELTS",
+      "TOEFL"
+     ]
+    },
+    {
+     "w": "hurdle",
+     "ipa": "'hə:dl",
+     "pos": "n.",
+     "defs": [
+      "栏架；跨栏赛跑",
+      "n. 障碍,跳栏,临时活动篱笆vt. 用篱笆围,越过,克服",
+      "n.跳栏；障碍；v.克服(障碍)"
+     ],
+     "ex": "Lack of funding remains the biggest hurdle facing young scientists seeking to conduct research.",
+     "zh": "缺乏资金仍然是年轻科学家开展研究面临的最大障碍。",
+     "exams": [
+      "GRE",
+      "IELTS",
+      "TOEFL"
+     ]
+    },
+    {
+     "w": "impact",
+     "ipa": "'impækt",
+     "pos": "n.",
+     "defs": [
+      "影响",
+      "n. 冲击,冲突,影响,效果vt. 挤入,撞击,压紧,对. . . 发生影响",
+      "n.冲击，影响"
+     ],
+     "ex": "The new policy had a significant impact on rural employment and household income.",
+     "zh": "新政策对农村就业和家庭收入产生了重大影响。",
+     "exams": [
+      "GRE",
+      "IELTS",
+      "TOEFL"
+     ]
+    }
+   ],
+   "reading": {
+    "source": "每日词段",
+    "en": "Space exploration has become a powerful driver of technological progress. As engineers **evolve** new instruments for studying the **frigid** vacuum beyond Earth, the benefits often **exceed** their original purpose. A camera designed to **filter** radiation from a distant **galaxy**, for instance, may later improve medical imaging on Earth. Such **exotic** technologies rarely stay confined to the laboratory; they gradually enter everyday life, from the **fabric** of protective clothing to the **handle** of a surgical tool. However, every ambitious mission must overcome a major **hurdle**: the enormous cost of launching equipment safely. Critics argue that this spending could be redirected to urgent social needs, and their concerns deserve serious attention. Nevertheless, the long-term **impact** of space research on communication, medicine and materials science is difficult to ignore, and it continues to justify careful public investment.",
+    "zh": "太空探索已成为技术进步的强大驱动力。当工程师们为研究地球之外**寒冷的**真空而**发展**新仪器时，其益处往往**超出**最初的目的。例如，一台为**过滤**来自遥远**星系**辐射而设计的相机，日后可能会改进地球上的医学成像。这类**外来的**技术很少局限于实验室；它们逐渐进入日常生活，从防护服装的**织物**到手术工具的**柄**。然而，每一项雄心勃勃的任务都必须克服一个重大**障碍**：安全发射设备的巨大成本。批评者认为，这笔开支可以转用于紧迫的社会需求，他们的担忧值得认真对待。尽管如此，太空研究对通信、医学和材料科学的长期**影响**难以忽视，它继续证明谨慎的公共投资是合理的。",
+    "why": "这段把你今天的 10 个词全串起来了。读第一遍别查词——先按上下文猜；读完再看上面的词表，你会发现这些词在句子里各自有了位置。"
+   },
+   "speaking": [
+    {
+     "part": "Part 3",
+     "q": "Do you think money can buy happiness?",
+     "ans": "The research answer is that it can, up to a point, and then it stops — which is a more interesting finding than either extreme.\n\nBelow a certain level of income, money is basically buying the absence of stress: you can pay the bill, fix the thing, take the taxi. That's not a small effect; it's the difference between being able to think about your life and being unable to.\n\nAbove that level, what money buys is mostly optionality — the ability to say no. And I'd argue that's the genuinely valuable part, more than any purchase. The people I've known who seemed most at ease weren't spending more; they just had more room to refuse things.\n\nWhat money can't buy is the part that actually determines whether a life feels good, which is roughly: whether you're doing something you chose, with people you'd choose again. That's not a satisfying answer at a dinner party, but I think it's the accurate one.",
+     "note": "「optionality — the ability to say no」是整段最亮的点。结尾「不是你买了什么，而是你能拒绝什么」很有分量。",
+     "swap": "这类「钱能不能买 X」的题，都用「分段讨论」：低区间解决什么 / 高区间解决什么 / 什么都解决不了的是什么。"
+    },
+    {
+     "part": "Part 1",
+     "q": "Where are you from?",
+     "ans": "I'm from Shenyang, in the north-east, though I've moved around a lot since then — Beijing for university, then Zhuhai and Suzhou for work. Shenyang still feels like home in a way the other places don't. When people ask, I usually say I'm from the north, because the accent gives it away before I get a chance to explain.",
+     "note": "「一个细节胜过三个形容词」。最后那句「口音先说漏了」是自然的口语推理。",
+     "swap": "换成你的真实家乡 + 一句家乡特征。不要列城市清单，选一个能展开的细节。"
+    }
+   ],
+   "wordtips": "今天这 10 个词里，evolve、exceed、exotic 最值得先吃透；其余的做到「见到能认出来」，写作时自然会想起来。"
   }
  ]
 }

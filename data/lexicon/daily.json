@@ -1,5 +1,5 @@
 {
- "cursor": 150,
+ "cursor": 160,
  "used": [
   "absorb",
   "abuse",
@@ -61,13 +61,20 @@
   "epic",
   "erupt",
   "even",
+  "evolve",
+  "exceed",
+  "exotic",
+  "fabric",
   "fault",
   "file",
+  "filter",
   "flaw",
   "flip",
   "flock",
   "flora",
   "forge",
+  "frigid",
+  "galaxy",
   "gale",
   "gauge",
   "gear",
@@ -80,6 +87,7 @@
   "grant",
   "gush",
   "hail",
+  "handle",
   "hatch",
   "hawk",
   "herd",
@@ -87,8 +95,10 @@
   "hive",
   "horn",
   "humid",
+  "hurdle",
   "idiom",
   "idol",
+  "impact",
   "inert",
   "infer",
   "issue",
@@ -167,6 +177,7 @@
   "2026-11-25",
   "2026-11-26",
   "2026-11-27",
-  "2026-11-28"
+  "2026-11-28",
+  "2026-11-29"
  ]
 }

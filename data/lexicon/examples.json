@@ -6250,5 +6250,205 @@
 "illiteracy": {
 "en": "Government campaigns have significantly reduced illiteracy rates among adults in rural areas.",
 "zh": "政府的宣传活动大幅降低了农村地区成年人的文盲率。"
+},
+"inflection": {
+"en": "The professor's gentle inflection rose at the end of each question, signalling that he expected a response from the class.",
+"zh": "教授温和的语调在每个问题末尾上扬，示意他希望全班作出回应。"
+},
+"interbreed": {
+"en": "When two closely related species interbreed in the wild, their offspring may inherit traits that neither parent population possessed.",
+"zh": "当两个亲缘关系很近的物种在野外杂交时，它们的后代可能继承父母种群都不具备的特征。"
+},
+"intonation": {
+"en": "Her rising intonation made the statement sound like a question, which confused several listeners during the seminar.",
+"zh": "她上扬的语调使这句话听起来像一个问题，让研讨会上好几位听众感到困惑。"
+},
+"jeopardise": {
+"en": "Cutting funding for public libraries could jeopardise children's access to books in low-income neighbourhoods.",
+"zh": "削减公共图书馆的经费可能会危及低收入社区儿童获取书籍的机会。"
+},
+"journalist": {
+"en": "The journalist spent three months interviewing villagers before publishing her investigation into the polluted river.",
+"zh": "这名记者花了三个月采访村民，之后才发表了她对受污染河流的调查报道。"
+},
+"microphone": {
+"en": "Without a working microphone, the guest speaker's voice could barely reach the students at the back of the hall.",
+"zh": "没有能用的麦克风，嘉宾的声音几乎传不到礼堂后排的学生那里。"
+},
+"missionary": {
+"en": "The missionary learned the local language and opened a small school that still serves the village today.",
+"zh": "这位传教士学会了当地语言，并开办了一所至今仍在为村庄服务的小学校。"
+},
+"multimedia": {
+"en": "Teachers who use multimedia resources such as videos and interactive maps tend to keep students more engaged.",
+"zh": "使用视频和互动地图等多媒体资源的教师往往能让学生更投入。"
+},
+"photograph": {
+"en": "A single photograph of the melting glacier became a powerful symbol of climate change worldwide.",
+"zh": "一张冰川融化的照片成了全世界气候变化的有力象征。"
+},
+"pictograph": {
+"en": "The ancient pictograph carved into the cave wall probably represented water or a nearby river.",
+"zh": "刻在洞壁上的古代象形文字很可能表示水或附近的河流。"
+},
+"plagiarise": {
+"en": "Students who plagiarise online essays risk failing the course and losing their academic credibility.",
+"zh": "抄袭网上论文的学生可能面临课程不及格和失去学术信誉的风险。"
+},
+"plantation": {
+"en": "The expansion of the palm oil plantation has reduced the habitat available to endangered orangutans.",
+"zh": "棕榈种植园的扩张减少了濒危猩猩可用的栖息地。"
+},
+"popularity": {
+"en": "The popularity of electric bicycles has grown rapidly as cities build more cycle lanes.",
+"zh": "随着城市修建更多自行车道，电动自行车的受欢迎程度迅速上升。"
+},
+"productive": {
+"en": "Short breaks between study sessions can make the time spent revising far more productive.",
+"zh": "学习之间的短暂休息能让复习时间效率高得多。"
+},
+"propaganda": {
+"en": "During the war, both sides used radio broadcasts as propaganda to influence public opinion.",
+"zh": "战争期间，双方都把电台广播用作影响公众舆论的宣传工具。"
+},
+"rainforest": {
+"en": "Scientists warn that clearing the rainforest for farming will accelerate global warming.",
+"zh": "科学家警告说，为农业开垦雨林将加速全球变暖。"
+},
+"scrutinise": {
+"en": "Investors should scrutinise the company's financial reports carefully before buying any shares.",
+"zh": "投资者在购买任何股票之前都应仔细审查该公司的财务报告。"
+},
+"spacecraft": {
+"en": "The spacecraft sent back detailed images of the planet's surface after a seven-year journey.",
+"zh": "这艘宇宙飞船在七年旅程后发回了该行星表面的详细图像。"
+},
+"specialise": {
+"en": "Many universities now specialise in research areas such as artificial intelligence and renewable energy.",
+"zh": "如今许多大学专攻人工智能和可再生能源等研究领域。"
+},
+"technology": {
+"en": "New technology has transformed the way farmers monitor crops and manage water supplies.",
+"zh": "新技术改变了农民监测作物和管理供水的方式。"
+},
+"understand": {
+"en": "To understand why people ignore health advice, researchers must examine their social and economic circumstances.",
+"zh": "要理解人们为何忽视健康建议，研究人员必须考察他们的社会和经济环境。"
+},
+"vagetation": {
+"en": "Thick vegetation along the riverbank provides shelter for birds and small mammals.",
+"zh": "河岸边茂密的植被为鸟类和小型哺乳动物提供了庇护所。"
+},
+"vocabulary": {
+"en": "Reading widely is one of the most effective ways to expand your vocabulary before the exam.",
+"zh": "广泛阅读是考前扩大词汇量最有效的方法之一。"
+},
+"volleyball": {
+"en": "The university built a new sports centre where students can play volleyball and badminton after class.",
+"zh": "这所大学新建了一个体育中心，学生课后可以在那里打排球和羽毛球。"
+},
+"well-known": {
+"en": "The city is well-known for its historic temples, which attract millions of visitors every year.",
+"zh": "这座城市以其历史悠久的寺庙而闻名，每年吸引数百万游客。"
+},
+"wilderness": {
+"en": "Protecting large areas of wilderness is essential for preserving biodiversity and natural ecosystems.",
+"zh": "保护大片荒野对于维护生物多样性和自然生态系统至关重要。"
+},
+"agriculture": {
+"en": "Modern agriculture depends heavily on irrigation, fertilisers and machinery to feed growing populations.",
+"zh": "现代农业严重依赖灌溉、化肥和机械来养活不断增长的人口。"
+},
+"cataclysmic": {
+"en": "A cataclysmic flood destroyed most of the town, forcing thousands of residents to relocate.",
+"zh": "一场灾难性的洪水摧毁了这座城镇的大部分地区，迫使数千居民搬迁。"
+},
+"competition": {
+"en": "Intense competition for university places pushes many students to attend private tutoring classes.",
+"zh": "大学名额的激烈竞争迫使许多学生参加私人辅导班。"
+},
+"contingency": {
+"en": "The expedition team carried extra food and fuel as a contingency in case of bad weather.",
+"zh": "探险队携带了额外的食物和燃料，以备恶劣天气的意外情况。"
+},
+"dining hall": {
+"en": "The new dining hall offers affordable meals and can seat over five hundred students at once.",
+"zh": "新食堂提供价格实惠的饭菜，可同时容纳五百多名学生就餐。"
+},
+"electronics": {
+"en": "The demand for consumer electronics such as smartphones has driven rapid growth in the manufacturing sector.",
+"zh": "对智能手机等消费电子产品的需求推动了制造业的快速增长。"
+},
+"engineering": {
+"en": "She chose to study engineering because she wanted to design safer bridges and buildings.",
+"zh": "她选择学习工程学，因为她想设计更安全的桥梁和建筑。"
+},
+"examination": {
+"en": "A careful examination of the data revealed that pollution levels had doubled over the decade.",
+"zh": "对数据的仔细检查显示，污染水平在这十年间翻了一番。"
+},
+"exploration": {
+"en": "Space exploration has led to numerous technological advances that benefit everyday life on Earth.",
+"zh": "太空探索带来了众多惠及地球日常生活的技术进步。"
+},
+"handwriting": {
+"en": "Teachers worry that children's handwriting is deteriorating as they type more and write less.",
+"zh": "教师们担心，随着孩子们打字越来越多、写字越来越少，他们的书写能力正在退化。"
+},
+"hydrosphere": {
+"en": "The hydrosphere includes all water on Earth, from oceans and rivers to vapour in the atmosphere.",
+"zh": "水圈包括地球上所有的水，从海洋、河流到大气中的水汽。"
+},
+"irregularly": {
+"en": "The irregularly shaped coastline makes it difficult to map the island accurately.",
+"zh": "不规则的曲折海岸线使准确绘制这座岛屿的地图变得困难。"
+},
+"loudspeaker": {
+"en": "An announcement came over the loudspeaker, asking passengers to proceed to gate twelve.",
+"zh": "扬声器里传来一则通知，请乘客前往十二号登机口。"
+},
+"polytechnic": {
+"en": "He studied mechanical design at a polytechnic before joining a manufacturing company.",
+"zh": "他在一所理工学院学习机械设计，之后进入一家制造公司工作。"
+},
+"surrounding": {
+"en": "Factories in the surrounding area have polluted the river, threatening local fishing communities.",
+"zh": "周边地区的工厂污染了河流，威胁着当地渔民社区。"
+},
+"abbreviation": {
+"en": "The abbreviation 'UN' stands for the United Nations and appears frequently in news reports.",
+"zh": "缩写“UN”代表联合国，经常出现在新闻报道中。"
+},
+"catastrophic": {
+"en": "Rising sea levels could have catastrophic consequences for low-lying coastal cities.",
+"zh": "海平面上升可能对低洼的沿海城市造成灾难性后果。"
+},
+"civilization": {
+"en": "The discovery of ancient tools suggests that civilization in this region began earlier than previously thought.",
+"zh": "古代工具的发现表明，该地区的文明起源比先前认为的更早。"
+},
+"eco-friendly": {
+"en": "Many consumers now prefer eco-friendly products even when they cost slightly more.",
+"zh": "如今许多消费者更青睐环保产品，即使它们价格略高。"
+},
+"experimental": {
+"en": "The experimental drug showed promising results in early trials but still requires extensive testing.",
+"zh": "这种实验性药物在早期试验中显示出可喜的结果，但仍需大量测试。"
+},
+"hairdressing": {
+"en": "She enrolled in a hairdressing course and soon found work at a busy city salon.",
+"zh": "她报名参加了美发课程，很快就在一家繁忙的城市沙龙找到了工作。"
+},
+"humanitarian": {
+"en": "Humanitarian organisations rushed food and medicine to the region after the earthquake.",
+"zh": "地震后，人道主义组织迅速将食品和药品送往该地区。"
+},
+"irreversible": {
+"en": "Scientists fear that damage to the coral reef may be irreversible within our lifetime.",
+"zh": "科学家担心，珊瑚礁的破坏可能在我们有生之年无法逆转。"
+},
+"overestimate": {
+"en": "Parents often overestimate how much time their children spend reading for pleasure.",
+"zh": "家长常常高估孩子花在休闲阅读上的时间。"
 }
 }
