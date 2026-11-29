@@ -1,5 +1,5 @@
 {
- "cursor": 160,
+ "cursor": 170,
  "used": [
   "absorb",
   "abuse",
@@ -107,9 +107,19 @@
   "jog",
   "lag",
   "linen",
+  "linger",
+  "liquid",
+  "litter",
   "log",
+  "lumber",
   "lunar",
+  "luxury",
   "lyric",
+  "mammal",
+  "mantle",
+  "marble",
+  "margin",
+  "marine",
   "mate",
   "mean",
   "mimic",
@@ -178,6 +188,7 @@
   "2026-11-26",
   "2026-11-27",
   "2026-11-28",
-  "2026-11-29"
+  "2026-11-29",
+  "2026-11-30"
  ]
 }
