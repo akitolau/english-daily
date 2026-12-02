@@ -3404,6 +3404,215 @@
     }
    ],
    "wordtips": "今天这 10 个词里，linger、liquid、litter 最值得先吃透；其余的做到「见到能认出来」，写作时自然会想起来。"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "教育 · 专利制度与创新教育",
+   "chunks": [
+    "d20261202"
+   ],
+   "words": [
+    {
+     "w": "mature",
+     "ipa": "mə'tjuə(r)",
+     "pos": "adj./v.",
+     "defs": [
+      "成熟的；成熟",
+      "a. 成熟的; 深思熟虑的; v. (使)成熟",
+      "a.成熟的；深思熟虑的"
+     ],
+     "ex": "Children mature at different rates, so comparing them by age alone can be misleading.",
+     "zh": "儿童成熟的速度各不相同，因此仅按年龄比较他们可能会产生误导。",
+     "exams": [
+      "GRE",
+      "IELTS",
+      "TOEFL"
+     ]
+    },
+    {
+     "w": "medium",
+     "ipa": "'mi:djəm",
+     "pos": "n./adj.",
+     "defs": [
+      "媒介；中间的；中等的",
+      "n. 媒体,方法,媒介a. 半生熟的,中的n. 媒体,中",
+      "n.媒介；(细菌等的)生存环境"
+     ],
+     "ex": "Television remains a powerful medium for shaping public opinion in many countries.",
+     "zh": "电视在许多国家仍然是塑造公众舆论的有力媒介。",
+     "exams": [
+      "GRE",
+      "IELTS",
+      "TOEFL"
+     ]
+    },
+    {
+     "w": "melody",
+     "ipa": "'melədi",
+     "pos": "n.",
+     "defs": [
+      "乐曲；旋律",
+      "n. 悦耳的旋律",
+      "n.旋律；歌曲"
+     ],
+     "ex": "The simple melody of the folk song has been passed down through generations.",
+     "zh": "这首民歌简单的旋律代代相传。",
+     "exams": [
+      "GRE",
+      "IELTS",
+      "TOEFL"
+     ]
+    },
+    {
+     "w": "mobile",
+     "ipa": "'məubail",
+     "pos": "adj.",
+     "defs": [
+      "可移动的；流动的",
+      "a. 多变的; n. 动的雕塑",
+      "a.易于移动的"
+     ],
+     "ex": "Mobile technology has transformed the way farmers access market prices and weather forecasts.",
+     "zh": "移动技术改变了农民获取市场价格和天气预报的方式。",
+     "exams": [
+      "GRE",
+      "IELTS",
+      "TOEFL"
+     ]
+    },
+    {
+     "w": "novice",
+     "ipa": "'nɔvis",
+     "pos": "n.",
+     "defs": [
+      "新手",
+      "n. 新手,初学者",
+      "n.生手，新手"
+     ],
+     "ex": "Even a novice can learn to identify common birds with the help of a good guide.",
+     "zh": "即使是一个新手，在良好指南的帮助下也能学会识别常见的鸟类。",
+     "exams": [
+      "GRE",
+      "IELTS",
+      "TOEFL"
+     ]
+    },
+    {
+     "w": "patent",
+     "ipa": "'peitnt",
+     "pos": "n./v.",
+     "defs": [
+      "专利；专利权；得到...的专利权；给...专利证",
+      "n. 专利权; a. 专利的; vt. 申请专利",
+      "a.显而易见的；n.专利权(证书)"
+     ],
+     "ex": "The company filed a patent for its new battery design to protect its commercial interests.",
+     "zh": "该公司为其新电池设计申请了专利以保护其商业利益。",
+     "exams": [
+      "GRE",
+      "IELTS",
+      "TOEFL"
+     ]
+    },
+    {
+     "w": "perish",
+     "ipa": "'periʃ",
+     "pos": "v.",
+     "defs": [
+      "毁灭；消亡；腐烂",
+      "v. 灭亡",
+      "v.死，毁灭"
+     ],
+     "ex": "Thousands of crops perished during the drought, leaving farmers without any income.",
+     "zh": "成千上万的庄稼在干旱中枯死，使农民失去了任何收入。",
+     "exams": [
+      "GRE",
+      "IELTS",
+      "TOEFL"
+     ]
+    },
+    {
+     "w": "plunge",
+     "ipa": "plʌndʒ",
+     "pos": "v./n.",
+     "defs": [
+      "纵身投入；猛跌；（使）投身。跳水；猛跌",
+      "n. 钻进,跳进,跳水,跳水池,落下,盲目投资,投入,下跌vi. 投入,跳进,急",
+      "v.投入，穿入，进入；俯冲"
+     ],
+     "ex": "Temperatures are expected to plunge below freezing across the northern region tonight.",
+     "zh": "预计今晚北部地区的气温将骤降至冰点以下。",
+     "exams": [
+      "GRE",
+      "IELTS",
+      "TOEFL"
+     ]
+    },
+    {
+     "w": "pollen",
+     "ipa": "'pɔlin",
+     "pos": "n./v.",
+     "defs": [
+      "花粉；给...授粉",
+      "n. 花粉",
+      "n.花粉"
+     ],
+     "ex": "Bees carry pollen from one flower to another, helping plants reproduce.",
+     "zh": "蜜蜂将花粉从一朵花带到另一朵花，帮助植物繁殖。",
+     "exams": [
+      "GRE",
+      "IELTS",
+      "TOEFL"
+     ]
+    },
+    {
+     "w": "radius",
+     "ipa": "'reidjəs",
+     "pos": "n.",
+     "defs": [
+      "半径",
+      "n. 半径,范围,辐射光线",
+      "n.半径"
+     ],
+     "ex": "Residents within a ten-kilometre radius of the plant were evacuated as a precaution.",
+     "zh": "作为预防措施，工厂十公里半径内的居民被疏散。",
+     "exams": [
+      "GRE",
+      "IELTS",
+      "TOEFL"
+     ]
+    }
+   ],
+   "reading": {
+    "source": "每日词段",
+    "en": "In an era when technological innovation determines national competitiveness, educators must reconsider how **novice** learners are trained to become **mature** researchers. A promising **medium** for this transformation is project-based instruction, in which students move beyond memorising a single **melody** of textbook facts and instead design **mobile** applications that address real community problems. Through such projects, learners encounter the **patent** system early, discovering how ideas are protected and commercialised. However, without careful guidance, enthusiasm may **plunge** when students realise that most prototypes **perish** in the competitive market, and a promising concept may never leave the **radius** of the classroom. Teachers should therefore integrate **pollen**-like cross-disciplinary knowledge, spreading ideas between fields so that beginners develop resilience and practical insight rather than narrow technical skill alone.",
+    "zh": "在技术革新决定国家竞争力的时代，教育者必须重新思考如何训练**新手**学习者成长为**成熟**的研究者。实现这一转变的一种有前景的**媒介**是项目式教学：学生不再只记住教科书事实这单一的**旋律**，而是设计**可移动的**应用程序来解决真实的社区问题。通过此类项目，学习者早早接触**专利**制度，了解想法如何被保护和商业化。然而，若缺乏悉心引导，当学生意识到多数原型在竞争市场中**消亡**、一个有前景的构想可能从未离开教室的**半径**时，热情可能**猛跌**。因此，教师应融入**花粉**般的跨学科知识，在领域之间传播思想，使初学者培养韧性与实践洞见，而非仅掌握狭窄的技术技能。",
+    "why": "这段把你今天的 10 个词全串起来了。读第一遍别查词——先按上下文猜；读完再看上面的词表，你会发现这些词在句子里各自有了位置。"
+   },
+   "speaking": [
+    {
+     "part": "Part 2",
+     "q": "Describe a skill you learned that took a long time. You should say: what the skill is; when you learned it; how you learned it; and explain why it took so long.",
+     "ans": "The skill I'd describe is writing clearly — not writing well, which is a different and much rarer thing, but writing in a way that doesn't waste the reader's time. I've been working on it for about four years and I'm still not done.\n\nI started because I had to. My job involved writing analysis that other people had to act on, and I kept getting the same response: 'I'm not sure what you're telling me to do.' That was humbling. I thought I was being thorough. I was being long.\n\nThe way I learned was mostly by deleting. I'd write something, cut it in half, and see what survived. Then someone showed me that most of what I was cutting was the part where I explained that I wasn't sure. The uncertainty was real, but burying it in caveats made the whole document useless.\n\nWhy it takes so long is that the skill isn't grammatical — it's deciding what matters. You can learn grammar in months. Judging relevance takes years, because you have to be wrong in front of people a lot of times first. I'm better than I was. I still over-explain when I'm nervous.",
+     "note": "「writing clearly 不是 writing well」这个区分很好。最后一句「我紧张时还是会解释太多」收了漂亮的自知之明。",
+     "swap": "换成你真实的技能（开车、做饭、编曲、数据分析）。核心是「为什么它慢」要给一个认知层面的理由，不是「需要多练」。"
+    },
+    {
+     "part": "Part 1",
+     "q": "Do you prefer reading paper books or e-books?",
+     "ans": "Paper, though not for the reason people usually give. I don't think paper is inherently more romantic — it's that I can't skim a physical book convincingly. On a screen I scroll and convince myself I've read the page. With paper, my eye has to travel across every line, so I actually finish what I start.",
+     "note": "不要重复「纸质书有味道」这种陈词。给一个功能性理由（物理限制导致真读完了）更有说服力。",
+     "swap": "如果你确实更爱电子书，就说它的理由：搜索、随身、便宜。关键是给出「别人没想到的理由」。"
+    },
+    {
+     "part": "Part 1",
+     "q": "Do you prefer to spend time with a large group or a few close friends?",
+     "ans": "A few, definitely. I'm not shy exactly, but I find large groups exhausting in a way I can't fully explain — I come home feeling like I've been performing rather than talking. With two or three people I can be slower and more honest, and I've noticed that's when I actually remember the conversation afterwards.",
+     "note": "「performing rather than talking」是很精准的对比。用「我记得那次对话」作为证据，比空说「我更放松」有说服力。",
+     "swap": "如果你更爱大群体，就说它的好处：能量、随机性、认识新人。保持「用具体体验作证据」的结构。"
+    }
+   ],
+   "wordtips": "今天这 10 个词里，mature、medium、melody 最值得先吃透；其余的做到「见到能认出来」，写作时自然会想起来。"
   }
  ]
 }
