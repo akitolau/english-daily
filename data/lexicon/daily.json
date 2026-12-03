@@ -1,5 +1,5 @@
 {
- "cursor": 180,
+ "cursor": 190,
  "used": [
   "absorb",
   "abuse",
@@ -150,19 +150,29 @@
   "quote",
   "radius",
   "realm",
+  "revise",
+  "reward",
+  "riddle",
   "ridge",
+  "ritual",
   "rural",
+  "sacred",
+  "saddle",
   "scale",
   "scan",
   "scarf",
+  "scheme",
   "score",
+  "screen",
   "shear",
+  "signal",
   "silt",
   "skim",
   "solo",
   "sow",
   "spawn",
   "spoil",
+  "sprawl",
   "spur",
   "stale",
   "steep",
@@ -200,6 +210,7 @@
   "2026-11-28",
   "2026-11-29",
   "2026-11-30",
-  "2026-12-02"
+  "2026-12-02",
+  "2026-12-03"
  ]
 }
